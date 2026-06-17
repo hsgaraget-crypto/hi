@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Ethics Detective Academy",
+  "description": "Gamified learning platform for 5th grade cyber information ethics and detective experience",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
